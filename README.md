@@ -178,6 +178,7 @@ Skills are not MCP servers and not tools. MCP defines how an agent connects to e
 - [Twitter Algorithm Optimizer](./twitter-algorithm-optimizer/) - Analyze and optimize tweets for maximum reach using Twitter's open-source algorithm insights. Rewrite and edit tweets to improve engagement and visibility.
 
 ### Creative & Media
+- [Reelfinery](https://github.com/lizhenhub/reelfinery-mcp) - Turns a one-line idea into a finished, ready-to-post video, image, voiceover, ad or film: 59 AI media tools via MCP plus a director skill that plans for free, quotes real cost before spending, and delivers finished MP4/image/audio/GLB files. Install with `/plugin marketplace add lizhenhub/reelfinery-mcp` or `npx skills add lizhenhub/reelfinery-mcp --skill reelfinery`. *By [@lizhenhub](https://github.com/lizhenhub)*
 
 - [anydesign](https://github.com/uxKero/anydesign) - Analyzes any image, URL, or Figma file and generates a structured `design.md` with the full design system, component inventory, and reconstruction notes — portable to v0, Lovable, Cursor or any AI builder. *By [@uxKero](https://github.com/uxKero)*
 - [Canvas Design](./canvas-design/) - Creates beautiful visual art in PNG and PDF documents using design philosophy and aesthetic principles for posters, designs, and static pieces.
